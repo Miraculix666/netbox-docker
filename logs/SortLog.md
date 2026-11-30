@@ -5411,9 +5411,153 @@
 [2026-11-29 17:21:06] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
 [2026-11-29 17:21:06] Found 0 script file(s) eligible for sorting in netbox-docker.
 [2026-11-29 17:21:06] Sorting finished for netbox-docker. Processed: 0 file(s).
-[2026-11-29 17:51:04] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
-[2026-11-29 17:51:04] Found 0 script file(s) eligible for sorting in netbox-docker.
-[2026-11-29 17:51:04] Sorting finished for netbox-docker. Processed: 0 file(s).
-[2026-11-30 07:42:20] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
-[2026-11-30 07:42:20] Found 0 script file(s) eligible for sorting in netbox-docker.
-[2026-11-30 07:42:20] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 17:41:05] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 17:41:05] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 17:41:05] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 17:53:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 17:53:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 17:53:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 18:00:59] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 18:00:59] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 18:00:59] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 18:20:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 18:20:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 18:20:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 18:40:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 18:40:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 18:40:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 19:00:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 19:00:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 19:00:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 19:20:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 19:20:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 19:20:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 19:40:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 19:40:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 19:40:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 19:53:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 19:53:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 19:53:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 20:00:59] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 20:00:59] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 20:00:59] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 20:20:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 20:20:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 20:20:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 20:40:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 20:40:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 20:40:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 21:01:00] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 21:01:00] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 21:01:00] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 21:20:59] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 21:20:59] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 21:20:59] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 21:40:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 21:40:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 21:40:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 21:53:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 21:53:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 21:53:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 22:00:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 22:00:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 22:00:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 22:20:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 22:20:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 22:20:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 22:40:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 22:40:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 22:40:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 23:00:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 23:00:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 23:00:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 23:20:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 23:20:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 23:20:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 23:40:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 23:40:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 23:40:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-29 23:53:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-29 23:53:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-29 23:53:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 00:00:59] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 00:00:59] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 00:00:59] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 00:21:00] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 00:21:00] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 00:21:00] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 00:40:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 00:40:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 00:40:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 01:00:59] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 01:00:59] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 01:00:59] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 01:20:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 01:20:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 01:20:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 01:40:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 01:40:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 01:40:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 01:53:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 01:53:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 01:53:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 02:00:59] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 02:00:59] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 02:00:59] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 02:20:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 02:20:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 02:20:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 02:40:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 02:40:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 02:40:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 03:00:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 03:00:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 03:00:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 03:20:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 03:20:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 03:20:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 03:40:56] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 03:40:56] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 03:40:56] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 03:53:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 03:53:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 03:53:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 04:00:59] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 04:00:59] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 04:00:59] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 04:20:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 04:20:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 04:20:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 04:40:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 04:40:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 04:40:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 05:01:01] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 05:01:01] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 05:01:01] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 05:20:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 05:20:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 05:20:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 05:40:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 05:40:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 05:40:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 05:53:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 05:53:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 05:53:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 06:01:00] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 06:01:00] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 06:01:00] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 06:20:58] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 06:20:58] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 06:20:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 06:40:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 06:40:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 06:40:58] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 07:01:02] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 07:01:02] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 07:01:02] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 07:20:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 07:20:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 07:20:57] Sorting finished for netbox-docker. Processed: 0 file(s).
+[2026-11-30 07:40:57] # Script Sorting and Metafile Companion Run Started for Repo: C:\GitHub\netbox-docker
+[2026-11-30 07:40:57] Found 0 script file(s) eligible for sorting in netbox-docker.
+[2026-11-30 07:40:57] Sorting finished for netbox-docker. Processed: 0 file(s).
