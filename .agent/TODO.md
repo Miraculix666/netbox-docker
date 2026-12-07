@@ -1,5 +1,5 @@
 ﻿# 📋 Ausstehende Aufgaben & Drift-Behebung für 'netbox-docker'
-> Automatisch generiert durch Nightly Agentic Audit am 2026-12-06 02:31:44
+> Automatisch generiert durch Nightly Agentic Audit am 2026-12-07 02:31:44
 > Diese Punkte konnten nachts nicht vollautomatisch ohne Richtungsentscheidung gelöst werden und erfordern Aufmerksamkeit.
 
 ## 🔴 Offene Handlungsempfehlungen
