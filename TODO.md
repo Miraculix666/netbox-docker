@@ -3,7 +3,7 @@
 > Diese Punkte konnten nachts nicht vollautomatisch ohne Richtungsentscheidung gelöst werden und erfordern Aufmerksamkeit.
 
 ## 🔴 Offene Handlungsempfehlungen
-- [ ] Fehlende Pflicht-Metafiles ergänzen: CHANGELOG.md
+- [x] Fehlende Pflicht-Metafiles ergänzen: CHANGELOG.md
 
 ### 🤖 Vorschlag des lokalen KI-Agenten:
 LLM-Analyse fehlgeschlagen: {"error":{"code":500,"message":"[json.exception.parse_error.101] parse error at line 5, column 136: syntax error while parsing value - invalid string: ill-formed UTF-8 byte; last read: '\"Du bist ein erfahrener System- und Softwarearchitekt. Handle strikt nach dem APEP-Protokoll und l�'","type":"server_error"}}
